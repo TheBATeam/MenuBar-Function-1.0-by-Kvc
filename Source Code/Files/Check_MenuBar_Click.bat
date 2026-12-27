@@ -41,4 +41,4 @@ REM Using Tunneling here...
 ENDLOCAL && Set "%~3=%__Main_Menu%" && Set "%~4=%__Sub_Menu%"
 Goto :EOF
 REM Don't Even Think of Doing SOmething - Nasty ;)
-www.thebateam.org
+https://batch-man.com

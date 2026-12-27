@@ -8,7 +8,7 @@ Set _Ver=1.0
 :: it is the ver.1.0 of MenuBar function... #kvc
 
 :: It will allow you to create Awesome batch programs with menuBars and Much more...
-:: Get it from www.thebateam.org, you'll find more awesome stuff like this.
+:: Get it from https://batch-man.com, you'll find more awesome stuff like this.
 
 :: :)
 
@@ -17,8 +17,8 @@ Set _Ver=1.0
 
 rem #kvc
 
-rem :: Visit www.thebateam.org for more extensions / plug-ins like this.... :]
-rem #TheBATeam
+rem :: Visit https://batch-man.com for more extensions / plug-ins like this.... :]
+rem #TheBATeam (Now Batch-Man)
 
 If /i "%~1" == "" (goto :help)
 If /i "%~1" == "/?" (goto :help)
@@ -108,7 +108,7 @@ Echo.REM Using Tunneling here...>>"!_Script!"
 Echo.ENDLOCAL ^&^& Set "%%~3=%%__Main_Menu%%" ^&^& Set "%%~4=%%__Sub_Menu%%">>"!_Script!"
 Echo.Goto :EOF>>"!_Script!"
 Echo.REM Don't Even Think of Doing SOmething - Nasty! ;)>>"!_Script!"
-Echo.www.thebateam.org>>"!_Script!"
+Echo.https://batch-man.com>>"!_Script!"
 batbox /g 0 0 /c 0x%_Color% /d "!_MenuBG!" !_MenuBar! /c 0x07
 Goto :EOF
 
@@ -178,6 +178,6 @@ Echo. For the most efficient output. This ver. uses GetInput By Aacini too. For 
 Echo. Advanced Output on the console.
 Echo.
 echo. Created By 'Kvc' aka "Karanveer Chouhan"
-echo. Visit www.thebateam.org for more...
-echo. #TheBATeam
+echo. Visit https://batch-man.com for more...
+echo. #TheBATeam ^(Now Batch-Man^)
 goto :eof

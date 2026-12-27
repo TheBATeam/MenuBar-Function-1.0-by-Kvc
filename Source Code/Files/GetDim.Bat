@@ -6,7 +6,7 @@ REM It Returns the current Dimensions of cmd console, which is calling this Func
 REM Syntax: Call GetDim [Rows] [Columns]
 
 Rem Visit https://batchprogrammers.blogspot.com for more extensions / plug-ins like this.... :]
-Rem #TheBATeam
+Rem #TheBATeam (Now Batch-Man)
 
 
 REM Checking things...
@@ -43,5 +43,5 @@ echo. Help		= Shows this screen.
 echo. ver		= Version of the function.
 echo.
 echo. Visit https://batchprogrammers.blogspot.com for more...
-echo. #Kvc with #TheBATeam
+echo. #Kvc with #TheBATeam ^(Now Batch-Man^)
 goto :eof

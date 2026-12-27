@@ -4,7 +4,7 @@ Set _Ver=2.0
 
 :: The function is quite awesome and can make your batch programs amazing in just a single line of Code
 :: our goal is to make things easy and simple for the programmers out there...
-:: If you like our work, Don't forget to give it a thumbs up at www.thebateam.org
+:: If you like our work, Don't forget to give it a thumbs up at https://batch-man.com
 :: you'll find more amazing stuff like this at the blog. :)
 
 :: The following Function is created by kvc...don't modify it...if you don't know what are you doing...
@@ -17,8 +17,8 @@ Set _Ver=2.0
 
 rem #kvc
 
-rem :: Visit www.thebateam.org for more extensions / plug-ins like this.... :]
-rem #TheBATeam
+rem :: Visit https://batch-man.com for more extensions / plug-ins like this.... :]
+rem #TheBATeam (Now Batch-Man)
 
 If /i "%~1" == "" (goto :help)
 If /i "%~1" == "/?" (goto :help)
@@ -175,6 +175,6 @@ echo. As it uses batbox.exe and calls it only once at the end of calculation...
 Echo. For the most efficient output. This ver. uses GetInput By Aacini too. For the
 Echo. Advanced Output on the console.
 Echo.
-echo. Visit www.thebateam.org for more...
-echo. #TheBATeam
+echo. Visit https://batch-man.com for more...
+echo. #TheBATeam ^(Now Batch-Man^)
 goto :eof

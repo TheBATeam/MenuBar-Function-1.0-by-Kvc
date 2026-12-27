@@ -63,5 +63,5 @@
  Advanced Output on the console.
 
  Created By 'Kvc' aka "Karanveer Chouhan"
- Visit www.thebateam.org for more...
- #TheBATeam
+ Visit https://batch-man.com (Note: thebateam.org is retired; batch-man.com is the next generation of the TheBATeam project and is actively managed) for more...
+ #TheBATeam (Now Batch-Man)

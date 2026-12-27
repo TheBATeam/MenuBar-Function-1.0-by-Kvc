@@ -19,8 +19,8 @@ rem :: Unwanted parameters are removed ... (i.e. Dialogue Box...) Make the color
 
 rem #kvc
 
-rem :: Visit www.thebateam.org for more extensions / plug-ins like this.... :]
-rem #TheBATeam
+rem :: Visit https://batch-man.com for more extensions / plug-ins like this.... :]
+rem #TheBATeam (Now Batch-Man)
 
 If /i "%~1" == "" (goto :help)
 If /i "%~1" == "/?" (goto :help)
@@ -184,6 +184,6 @@ echo. ver		= Version of Box function
 echo.
 echo. This version 4.0 of Box function contains much more GUI Capabilities.
 echo. As it uses batbox.exe and calls it only once at the end of calculation...
-echo. Visit www.thebateam.org for more...
-echo. #Kvc with #TheBATeam
+echo. Visit https://batch-man.com for more...
+echo. #Kvc with #TheBATeam ^(Now Batch-Man^)
 goto :eof

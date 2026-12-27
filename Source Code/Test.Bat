@@ -1,7 +1,7 @@
 @Echo off
 cls
 
-Title MenuBar 1.0 - Demo - www.thebateam.org
+Title MenuBar 1.0 - Demo - https://batch-man.com
 Set "Path=%Path%;%cd%;%cd%\files"
 Color 0a
 
